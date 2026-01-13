@@ -15,7 +15,10 @@ app.get(("/yutube"), (req, res) => {
 app.get(("/about"), (req, res) => {
     res.send("<H1>Hello  Yaro...</H1>");
 })
-
+ 
+app.get(("/connect"), (req, res) => {
+    res.send("<a href = \"https://www.vecteezy.com/photo/41166062-ai-generated-hawk-high-quality-image\">");
+})
 
 app.listen(process.env.PORT, () =>{
     console.log(`Server is running on port " + ${PORT}`);
